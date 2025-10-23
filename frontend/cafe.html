@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Café Menu</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1 id="cafe-name">Café</h1>
+    <button id="back-btn">← Back</button>
+  </header>
+  <main>
+    <div class="filter">
+      <label for="category">Filter by Category:</label>
+      <select id="category">
+        <option value="">All</option>
+        <option value="Coffee">Coffee</option>
+        <option value="Dessert">Dessert</option>
+      </select>
+      <button id="searchBtn">Search</button>
+    </div>
+
+    <div id="menu"></div>
+  </main>
+  <script src="cafe.js"></script>
+</body>
+</html>
