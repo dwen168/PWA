@@ -38,4 +38,16 @@ document.getElementById("back-btn").onclick = () => {
   document.getElementById("cafes").classList.remove("hidden");
 };
 
+function addAdminButton() {
+  const header = document.querySelector("header");
+  if (header) {
+    const adminButton = document.createElement("a");
+    adminButton.href = "/admin.html";
+    adminButton.textContent = "Admin Login";
+    adminButton.className = "admin-btn"; 
+    header.appendChild(adminButton);
+  }
+}
+
 loadCafes();
+addAdminButton();

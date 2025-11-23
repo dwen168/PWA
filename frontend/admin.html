@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Admin - Cafe Menu</title>
+    <link rel="stylesheet" href="/style.css" />
+    <style>
+      .form-container {
+        margin-bottom: 2rem;
+        padding: 1rem;
+        border: 1px solid #ccc;
+        border-radius: 8px;
+      }
+      .form-container input {
+        display: block;
+        width: calc(100% - 1rem);
+        padding: 0.5rem;
+        margin-bottom: 0.5rem;
+      }
+      .menu-item-admin {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 0.5rem;
+        border-bottom: 1px solid #eee;
+      }
+      .menu-item-admin button {
+        margin-left: 0.5rem;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>Admin Panel</h1>
+      <a href="/" class="back-btn" style="text-decoration: none">🏠 Home</a>
+    </header>
+
+    <main>
+      <div class="form-container">
+        <h2 id="form-title">Add New Menu Item</h2>
+        <input type="hidden" id="menu-id" />
+        <input type="text" id="cafe-name" placeholder="Cafe Name" />
+        <input type="text" id="item-name" placeholder="Item Name" />
+        <input type="text" id="category" placeholder="Category" />
+        <input type="number" id="price" placeholder="Price" step="0.01" />
+        <button id="save-btn">Save Item</button>
+        <button id="cancel-btn" class="hidden">Cancel Edit</button>
+      </div>
+
+      <hr />
+
+      <div id="menu-list-admin"></div>
+    </main>
+
+    <script src="/admin.js"></script>
+  </body>
+</html>
